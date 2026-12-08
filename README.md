@@ -44,18 +44,14 @@ how they differ from and complement this work.
 * Appendix F holds descriptions of projects that were accomplished using the MASS framework.
 * Appendix D holds considerations about AM and FM performed with logarithmic oscillations.
 
-There are musical pieces and software packages that used MASS
-and are not linked here properly.
-They should be linked here somehow, somewhen.
-This is a start:
-* Musical pieces:
-  - [Here](https://soundcloud.com/le-poste-tche)
-are some of them (both already linked to MASS documentation and still not linked).
-* Software:
-  - The [music](https://github.com/ttm/music) (or [here](https://pypi.org/project/music/) on PyPI) Python package is entirely based on MASS. It should be split into smaller packages ASAP.
-  - Most of them, today (2017-Sep-23) should be in [my git repositories](https://github.com/ttm).
-* Standalone scripts:
-  - A number of them will be found by following the links above.
+Some pieces composed with MASS are on [Renato Fabbri's SoundCloud](https://soundcloud.com/le-poste-tche).
+His [GitHub repositories](https://github.com/ttm) include related software and standalone scripts.
+
+* The [`music` Python package](https://github.com/ttm/music) implements MASS synthesis.
+  Install it from [PyPI](https://pypi.org/project/music/) and follow the [documentation](https://ttm.github.io/music/) to synthesize notes and write them to a WAV file.
+* [SSTIM](https://w3id.org/sstim) provides a vocabulary for describing sensory stimuli, including a tone's frequency and modulation.
+  [SSTIM Workbench](https://w3c-cg.github.io/sstim/) lets you inspect those descriptions and compare stimulus parameters across published protocols.
+* [BioSynCare](https://biosyncare.com/) offers free rhythmic sound and guided breathing sessions you can try in your browser without an account.
 
 ### license
 All the code and documentation in the MASS framework is Public Domain.
