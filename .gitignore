@@ -18,3 +18,5 @@ pythonlisting.tex
 *.bcf
 *.run.xml
 src/aux/hrtf/
+.DS_Store
+/src/figures/movContraponto_.png
