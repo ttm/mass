@@ -7,10 +7,10 @@ ax=p.subplot(111)
 p.xlabel(r"time $\rightarrow$",fontsize=19)
 p.ylabel(r"amplitude $\rightarrow$", fontsize=19)
 
-De=2*100. # total duration (\Delta)
-DA=2*20. # attack duration \Delta_A
-DD=2*20. # decay duration \Delta_D
-DR=2*20. # release duration \Delta_R
+De=2*100 # total duration (\Delta)
+DA=2*20 # attack duration \Delta_A
+DD=2*20 # decay duration \Delta_D
+DR=2*20 # release duration \Delta_R
 SS=.4 # fration of amplitude where occurs the sustain
 xi=1e-2 # -180dB to start fade in and finish fade out
 
@@ -62,10 +62,10 @@ p.plot((-20,7),(SS,SS),'k--')
 ###############################
 ######################
 
-De=2*100. #duracao total (\Delta)
-DA=2*20. # duracao do ataque \Delta_A
-DD=2*20. # duracao do decay \Delta_D
-DR=2*20. # duracao do release \Delta_R
+De=2*100 #duracao total (\Delta)
+DA=2*20 # duracao do ataque \Delta_A
+DD=2*20 # duracao do decay \Delta_D
+DR=2*20 # duracao do release \Delta_R
 SS=.4 # fração da amplitude em que ocorre o sustain
 xi=1e-2 # -180dB para iniciar o fade in e finalizar o fade out
 
@@ -134,7 +134,7 @@ p.ylim(-3.8,1.2)
 p.yticks((-1-2.5,0-2.5,SS-2.5,1-2.5),(-1,0,r"$a_S$",1),fontsize=20)
 
 
-fig.legend((*p1,*p2),(u"Sampled sound subjected to the ADSR envelope with linear variation",u"Sampled sound subjected to the ADSR envelope with logarithmic variation"),"upper center",numpoints=3, fontsize=16)
+fig.legend((*p1,*p2),(u"Sampled sound subjected to the ADSR envelope with linear variation",u"Sampled sound subjected to the ADSR envelope with logarithmic variation"),loc="upper center",numpoints=3, fontsize=16)
 
 p.savefig("../../doc/figures/adsr_.png")
 p.show()
